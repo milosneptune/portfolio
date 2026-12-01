@@ -3,7 +3,7 @@ layout: about
 permalink: /about
 profile:
   align: left
-  image: profile.jpg
+  image: 
 published: true
 ---
 
